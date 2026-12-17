@@ -1,0 +1,4 @@
+node_modules/
+dist/
+*.slicer.json
+.DS_Store

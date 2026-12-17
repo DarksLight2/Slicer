@@ -1,0 +1,19 @@
+{
+  "name": "slicer",
+  "version": "0.1.0",
+  "description": "Desktop editor for resizable image components",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check src/editor.mjs && node --check src/slices.mjs && node --check src/export.mjs && node --check electron/main.cjs && node --check electron/preload.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "electron": "45.8.1"
+  }
+}
